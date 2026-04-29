@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support &amp; FAQ · EdgeNode</title>
+  <style>
+    :root {
+      --bg: #0a0e14;
+      --surface: #11161e;
+      --electric-blue: #4DA8FF;
+      --neon-cyan: #00E5FF;
+      --text: #e6edf3;
+      --muted: #8590a0;
+      --border: #1f2630;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    header {
+      background: linear-gradient(180deg, rgba(77,168,255,0.06) 0%, rgba(0,229,255,0.02) 100%);
+      padding: 28px 24px 22px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo {
+      font-family: 'SF Mono', 'Menlo', monospace;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--electric-blue);
+      letter-spacing: 1px;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .logo .glyph { color: var(--neon-cyan); }
+    header p {
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: 0.3px;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 36px 24px 60px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 32px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .faq {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 14px 0;
+    }
+    .faq-q {
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+    .faq-a {
+      font-size: 15px;
+      color: #c9d3df;
+    }
+    p { margin-bottom: 14px; color: #c9d3df; }
+    a { color: var(--neon-cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    strong { color: var(--text); font-weight: 600; }
+    .contact-box {
+      background: linear-gradient(180deg, rgba(77,168,255,0.08) 0%, rgba(0,229,255,0.03) 100%);
+      border: 1px solid var(--electric-blue);
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin: 30px 0;
+      text-align: center;
+    }
+    .contact-box .label {
+      font-size: 12px;
+      letter-spacing: 1px;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .contact-box a {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--neon-cyan);
+    }
+    footer {
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--neon-cyan); }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="logo">EDGE<span class="glyph">/</span>NODE</span>
+    <p>Bio-driven trading insights</p>
+  </header>
+
+  <main>
+    <h1>Support &amp; FAQ</h1>
+    <p class="subtitle">Need help? We respond within one business day.</p>
+
+    <div class="contact-box">
+      <div class="label">Email Support</div>
+      <a href="mailto:empire@tan.wiki">empire@tan.wiki</a>
+    </div>
+
+    <h2>Common questions</h2>
+
+    <div class="faq">
+      <div class="faq-q">How do I cancel my Edge Pro subscription?</div>
+      <div class="faq-a">Open the iOS Settings app → tap your name at the top → Subscriptions → EdgeNode → Cancel Subscription. Apple handles all subscription billing; we don't store your payment information.</div>
+    </div>
+
+    <div class="faq">
+      <div class="faq-q">Why isn't EdgeNode reading my heart rate?</div>
+      <div class="faq-a">Open iOS Settings → Health → Data Access &amp; Devices → EdgeNode → make sure both <strong>Heart Rate</strong> and <strong>Heart Rate Variability</strong> are toggled on. If it still doesn't update, force-quit and relaunch EdgeNode. Live readings require an Apple Watch paired to your iPhone.</div>
+    </div>
+
+    <div class="faq">
+      <div class="faq-q">Sign in with Apple isn't advancing past the welcome screen.</div>
+      <div class="faq-a">This was a known issue in build 1 (1) and earlier. Update to build 1 (3) or later via TestFlight. If you're still seeing it on a later build, please email us with the build number (Settings → About in EdgeNode).</div>
+    </div>
+
+    <div class="faq">
+      <div class="faq-q">The paywall says "Plans Unavailable."</div>
+      <div class="faq-a">Apple's StoreKit sandbox can take up to 24 hours to vend new subscriptions on a fresh TestFlight install. Try restarting your device and reopening the app the next day. If it persists past 24 hours, email us.</div>
+    </div>
+
+    <div class="faq">
+      <div class="faq-q">How do I delete my account?</div>
+      <div class="faq-a">Email <a href="mailto:empire@tan.wiki">empire@tan.wiki</a> with the subject "Delete my account" from the email associated with your Sign in with Apple session. We'll confirm receipt and delete your account and all associated data within 30 days.</div>
+    </div>
+
+    <div class="faq">
+      <div class="faq-q">Does EdgeNode execute trades or move money?</div>
+      <div class="faq-a">No. EdgeNode is a personal analytics tool. It reads your biometric state and lets you log trades manually. It does not connect to brokerages, execute orders, or move funds. All trading decisions are your own.</div>
+    </div>
+
+    <div class="faq">
+      <div class="faq-q">Do I need an Apple Watch?</div>
+      <div class="faq-a">No, but the experience is much better with one. Without a Watch, you can still log trades and review session history; you just won't get live biometric state classification.</div>
+    </div>
+
+    <h2>Privacy &amp; Terms</h2>
+    <p>
+      <a href="edge-privacy.html">Privacy Policy</a> ·
+      <a href="edge-terms.html">Terms of Use</a>
+    </p>
+
+    <h2>Disclaimer</h2>
+    <p>EdgeNode is a personal analytics tool, not a regulated financial product. It does not provide investment advice. EdgeNode is not a medical device and biometric readings should not be used for medical diagnosis or treatment.</p>
+  </main>
+
+  <footer>
+    &copy; 2026 EdgeNode · <a href="edge-privacy.html">Privacy</a> · <a href="edge-terms.html">Terms</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy · EdgeNode</title>
+  <style>
+    :root {
+      --bg: #0a0e14;
+      --surface: #11161e;
+      --electric-blue: #4DA8FF;
+      --neon-cyan: #00E5FF;
+      --text: #e6edf3;
+      --muted: #8590a0;
+      --border: #1f2630;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    header {
+      background: linear-gradient(180deg, rgba(77,168,255,0.06) 0%, rgba(0,229,255,0.02) 100%);
+      padding: 28px 24px 22px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo {
+      font-family: 'SF Mono', 'Menlo', monospace;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--electric-blue);
+      letter-spacing: 1px;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .logo .glyph { color: var(--neon-cyan); }
+    header p {
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: 0.3px;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 36px 24px 60px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .last-updated {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 32px;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin-bottom: 14px; color: #c9d3df; }
+    ul {
+      margin: 10px 0 14px 20px;
+      color: #c9d3df;
+    }
+    ul li { margin-bottom: 6px; }
+    a { color: var(--neon-cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    strong { color: var(--text); font-weight: 600; }
+    .callout {
+      background: var(--surface);
+      border-left: 3px solid var(--electric-blue);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 20px 0;
+      font-size: 15px;
+      color: var(--text);
+    }
+    footer {
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--neon-cyan); }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="logo">EDGE<span class="glyph">/</span>NODE</span>
+    <p>Bio-driven trading insights</p>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="last-updated">Last updated: April 28, 2026</p>
+
+    <div class="callout">
+      EdgeNode is a personal analytics tool. Your biometric and trading data stays yours — we collect only what's required to run the app and never sell your data.
+    </div>
+
+    <h2>1. What We Collect</h2>
+    <ul>
+      <li><strong>Account identifier</strong> — a unique user ID generated when you sign in with Apple or continue as a guest. Stored by our authentication provider (Supabase).</li>
+      <li><strong>Health data (with permission)</strong> — heart rate and heart rate variability (HRV) read from Apple HealthKit. This data is used on-device for state classification and is not transmitted to our servers.</li>
+      <li><strong>Trading session metadata</strong> — trade entries you log inside the app (timestamps, P&amp;L values you enter manually). Stored against your account so your data syncs across your devices.</li>
+      <li><strong>Subscription status</strong> — managed by RevenueCat to verify that your Edge Pro subscription is active. We do not see or store your payment details.</li>
+      <li><strong>Crash and diagnostic data</strong> — if you opt in via iOS, Apple may share anonymised crash reports with us to help fix bugs.</li>
+    </ul>
+
+    <h2>2. What We Don't Collect</h2>
+    <ul>
+      <li>We do not sell, share, or rent your data to third parties.</li>
+      <li>We do not collect contacts, photos, microphone audio, or location.</li>
+      <li>We do not use advertising SDKs or build advertising profiles.</li>
+      <li>We do not transmit raw HealthKit data off your device.</li>
+    </ul>
+
+    <h2>3. How Your Data Is Stored</h2>
+    <p>HealthKit data (heart rate, HRV) is read on-device only. State classification happens locally; the resulting summary state (focused, overheated, flat, calm) may be stored against your trading sessions in our backend so you can review history.</p>
+    <p>Trading session entries and your account ID are stored in our backend (Supabase). All data in transit is encrypted with TLS.</p>
+
+    <h2>4. Apple Watch</h2>
+    <p>If you use the EdgeNode Apple Watch app, biometric data syncs directly between your iPhone and Watch using Apple's WatchConnectivity framework. This is a local, device-to-device connection — no data passes through any server.</p>
+
+    <h2>5. Third-Party Services</h2>
+    <ul>
+      <li><strong>Apple HealthKit</strong> — reads health data on your device only. <a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a></li>
+      <li><strong>Supabase</strong> — stores your account ID and session data. <a href="https://supabase.com/privacy">Supabase Privacy Policy</a></li>
+      <li><strong>RevenueCat</strong> — manages subscription validation. <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></li>
+      <li><strong>Apple StoreKit</strong> — handles all payment processing. Apple's privacy policy governs payment data.</li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>EdgeNode is intended for adult traders aged 18 and over. We do not knowingly collect data from children under 13.</p>
+
+    <h2>7. Data Deletion</h2>
+    <p>You can delete your data at any time:</p>
+    <ul>
+      <li><strong>Sign out</strong> — Settings → Sign out (clears local session data).</li>
+      <li><strong>Revoke HealthKit access</strong> — iOS Settings → Health → Data Access &amp; Devices → EdgeNode.</li>
+      <li><strong>Delete account</strong> — email <a href="mailto:empire@tan.wiki">empire@tan.wiki</a> from the Apple ID associated with your account, subject "Delete my account." We confirm and delete within 30 days.</li>
+    </ul>
+
+    <h2>8. Disclaimer</h2>
+    <p>EdgeNode is a personal analytics tool. It does not provide investment advice, execute trades, or move funds. All trading decisions are your own. EdgeNode is not a medical device and should not be used for medical diagnosis or treatment.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>If we make material changes, we'll update the "Last updated" date above and notify users in-app where appropriate.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions about privacy? <a href="mailto:empire@tan.wiki">empire@tan.wiki</a></p>
+  </main>
+
+  <footer>
+    &copy; 2026 EdgeNode · <a href="edge-terms.html">Terms of Use</a> · <a href="edge-support.html">Support</a>
+  </footer>
+</body>
+</html>
